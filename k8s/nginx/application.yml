@@ -14,5 +14,5 @@ spec:
   project: default
   source:
     path: k8s/nginx
-    repoURL: https://github.com/argoproj/argocd-example-apps.git
+    repoURL: https://github.com/Israel-Ferreira/aplicacao-simples-nginx.git
     targetRevision: HEAD

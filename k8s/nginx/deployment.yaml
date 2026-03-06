@@ -19,7 +19,7 @@ spec:
     spec:
       replicas: 3
       containers:
-        - image: nginx:latest
+        - image: nginx:stable
           name: nginx-simplorio
           ports:
             - containerPort: 80
