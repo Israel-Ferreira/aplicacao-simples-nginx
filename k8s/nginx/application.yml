@@ -15,4 +15,4 @@ spec:
   source:
     path: k8s/nginx
     repoURL: https://github.com/Israel-Ferreira/aplicacao-simples-nginx.git
-    targetRevision: HEAD
+    targetRevision: main
