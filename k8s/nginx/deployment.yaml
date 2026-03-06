@@ -19,7 +19,7 @@ spec:
 
     spec:
       containers:
-        - image: nginx:stable
+        - image: nginx
           name: nginx-simplorio
           ports:
             - containerPort: 80
