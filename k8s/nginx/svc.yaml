@@ -1,0 +1,28 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: nginx-svc
+  labels:
+    app: nginx-svc
+
+
+spec:
+  type: LoadBalancer
+  selector:
+    app: nginx
+  ports:
+    - port: 8080
+      targetPort: 80
+      protocol: TCP
+      name: http
+
+    - port: 8443
+      targetPort: 443
+      protocol: TCP
+      name: https
+
+      
+
+    
+
